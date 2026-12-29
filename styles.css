@@ -191,3 +191,9 @@
 .home-gallery-caption{display:flex;justify-content:space-between;gap:10px;padding:12px 18px;color:#8c7a90;font-size:8px;font-weight:800;letter-spacing:.15em}
 @media(max-width:680px){.home-photo-gallery{border-radius:15px;margin-bottom:20px}.home-gallery-stage{min-height:470px}.home-gallery-slide img{object-position:center}.home-gallery-shade{background:linear-gradient(0deg,rgba(22,9,31,.91) 0%,rgba(25,10,34,.55) 53%,rgba(25,10,34,.12) 100%)}.home-gallery-copy{left:22px;right:20px;top:auto;bottom:84px;transform:none}.home-gallery-copy h2{font-size:43px;margin:12px 0}.home-gallery-copy p{font-size:12px;max-width:320px}.home-gallery-controls{right:16px;bottom:17px;gap:7px}.home-gallery-controls button{width:34px;height:34px}.home-gallery-caption{font-size:7px;padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){.home-gallery-slide,.home-gallery-slide img,.home-gallery-story{transition:none!important}}
+
+
+/* PWA install affordance and compact mobile header refinements */
+.install-app-btn{border:1px solid #d8b66d;background:#2a1534;color:#f4dfaa;border-radius:22px;padding:8px 12px;font:700 11px 'DM Sans',sans-serif;cursor:pointer;white-space:nowrap}.install-app-btn:hover{background:#d8b66d;color:#24102f}.install-app-btn:focus-visible{outline:3px solid #e7c77f;outline-offset:3px}
+@media(max-width:520px){.topbar{gap:7px;padding-left:10px;padding-right:10px}.brandlogo{max-width:132px;max-height:42px;object-fit:contain}.topright{gap:6px}.userlabel{display:none}.install-app-btn{padding:7px 9px;font-size:10px}.topright .goldbtn.small{padding:8px 10px;font-size:10px}}
+@media(min-width:521px) and (max-width:760px){.topright{gap:8px}}
