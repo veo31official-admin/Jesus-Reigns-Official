@@ -4,6 +4,7 @@
   const button = document.getElementById('installAppBtn');
   const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
   if (button && !isStandalone()) {
+    button.classList.remove('hidden');
     window.addEventListener('beforeinstallprompt', event => {
       event.preventDefault();
       deferredPrompt = event;
