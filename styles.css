@@ -208,3 +208,5 @@
 .bible-toolbar{flex-wrap:wrap}.bible-toolbar select{max-width:240px}.bible-subnav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 18px}
 .bible-result-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.bible-action{border:1px solid #e4d9c8;border-radius:20px;padding:6px 10px;background:#fbf8f2;color:#604d68;font:600 11px 'DM Sans',sans-serif;cursor:pointer}.bible-action.is-saved{background:#f5edda;border-color:#d5b56e;color:#72501b}
 @media(max-width:520px){.live-clock{min-width:58px;padding:6px 7px;font-size:10px}.notification-panel{top:66px;right:10px}.bible-toolbar select{max-width:100%;width:100%}.bible-subnav{align-items:flex-start}}
+
+.announcement-admin{margin:18px 0}.announcement-admin form{display:grid;gap:10px}.announcement-admin h2{margin-top:0;color:var(--purple)}.announcement-admin textarea{min-height:95px}
