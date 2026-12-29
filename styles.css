@@ -2,3 +2,48 @@
 @media(max-width:1000px){.shell{grid-template-columns:210px minmax(0,1fr)}main{padding:27px 24px}.three{grid-template-columns:repeat(2,minmax(0,1fr))}.prayer-layout{grid-template-columns:1fr}}
 @media(max-width:700px){.topbar{height:60px;padding:0 13px}.mobile-menu{display:block}.brand{font-size:12px}.brandmark{width:31px;height:31px}.userlabel{display:none}.shell{display:block;min-height:calc(100vh - 60px)}.sidebar{display:none;position:fixed;z-index:35;top:60px;left:0;bottom:0;width:min(82vw,300px);height:auto;box-shadow:10px 0 30px #160b1e22}.sidebar.open{display:block}main{padding:18px 13px 88px}.hero{padding:34px 24px;min-height:330px}.hero h1{font-size:39px}.hero:after{font-size:170px;right:-4%;top:20%}.three{grid-template-columns:1fr}.feature-card{min-height:0}.home-cta{align-items:flex-start;flex-direction:column;padding:20px}.sectionhead{margin:27px 0 14px}.pagetitle{font-size:31px}.toolbar{align-items:stretch}.toolbar .grow{flex-basis:100%}.toolbar select{flex:1}.toolbar button{flex:0 0 auto}.journalgrid{grid-template-columns:1fr}.prayer-stats,.admin-stats{gap:7px}.prayer-stats>div,.stat{padding:13px 6px}.prayer-stats b,.stat b{font-size:22px}.prayer-stats span,.stat span{font-size:9px}.map{height:310px}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;justify-content:space-around;background:#fff;padding:8px 3px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);z-index:25;box-shadow:0 -5px 20px #2113290a}.bottomnav button{border:0;background:none;color:#78647f;min-width:0;flex:1;font-size:17px}.bottomnav button.active{color:var(--purple)}.bottomnav small{display:block;font-size:9px;margin-top:2px}.field-row{grid-template-columns:1fr}.checks{grid-template-columns:repeat(2,1fr)}.verse{padding:19px;gap:12px}.verse blockquote{font-size:16px}.devotion{padding:24px}.modalbox{padding:24px 20px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+#prayer{background:#0d0b12;color:#f4eee2;padding:16px;border-radius:16px}
+#prayer .card{background:#17131f;border-color:#2e2739;color:#f4eee2}
+#prayer .card p,#prayer .muted,#prayer .checks label,#prayer .consent,#prayer .smallmuted{color:#bdb3c6}
+#prayer .field{background:#221d2b;color:#fff;border-color:#3a3147}
+#prayer .prayer-stats>div{background:#17131f;border-color:#2e2739;color:#f4eee2}
+#prayer .map{background:#111}
+#prayer .leaflet-tile{filter:invert(1) hue-rotate(180deg) brightness(.85)}
+.dawn{max-width:620px;margin:0 auto 18px;text-align:center}
+.dawn h1{font:700 30px/1.2 'Playfair Display',serif}
+.dawnverse{font-style:italic;line-height:1.6}.dawnverse small{display:block;color:#ffc23d;margin-top:6px}
+.flamebtn,#intercessorSubmit{background:linear-gradient(90deg,#ffc23d,#ff7a18);color:#1a0d00;border:0;border-radius:10px;padding:14px;width:100%;font-weight:700}
+
+.brandlogo{height:52px;width:auto;display:block}
+
+/* Flying In — uses the existing Jesus Reigns purple, gold and white design system. */
+.flight-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(320px,1.1fr);gap:20px;align-items:start;margin-top:22px}
+.flight-intro{padding:25px 8px 10px}
+.flight-intro h2{font:700 27px 'Playfair Display',Georgia,serif;color:var(--purple);margin:0 0 12px}
+.flight-intro>p{color:var(--muted);line-height:1.8}
+.flight-steps{display:grid;gap:13px;margin-top:25px}
+.flight-steps article{display:flex;gap:13px;align-items:flex-start;padding:14px;background:#fff;border:1px solid var(--line);border-radius:13px}
+.flight-steps article>span{display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:50%;background:var(--purple-soft);color:var(--purple);font-weight:800}
+.flight-steps h3{margin:1px 0 4px;font-size:14px;color:var(--ink)}
+.flight-steps p{margin:0;color:var(--muted);font-size:12px;line-height:1.55}
+.flight-card h2{font:700 23px 'Playfair Display',Georgia,serif;color:var(--purple)}
+.flight-card>label:not(.flight-oneway){display:block;font-size:12px;font-weight:700;color:var(--ink);margin:12px 0 5px}
+.airport-chips{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}
+.airport-chip{border:1px solid #d9cddd;background:#fff;color:var(--purple);border-radius:24px;padding:9px 13px;font-weight:600;font-size:12px}
+.airport-chip.active{background:var(--purple);border-color:var(--purple);color:#fff}
+.flight-oneway{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:13px;margin:14px 0}
+.flight-oneway input{accent-color:var(--purple);width:17px;height:17px}
+.flight-route{display:flex;align-items:center;gap:12px;padding:16px 14px;margin:17px 0;background:#faf7fb;border:1px solid var(--line);border-radius:13px;color:var(--purple);font-size:14px}
+.flight-route>span:first-child,.flight-route>span:last-child{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.route-line{height:1px;flex:1;border-top:2px dashed #c9b8cf}
+.flight-search{display:block;text-align:center;text-decoration:none;padding:14px 16px;border-radius:28px;font-size:14px}
+.flight-disclaimer{font-size:10px;color:var(--muted);line-height:1.5;margin:12px 2px 0}
+@media(max-width:850px){.flight-layout{grid-template-columns:1fr}.flight-intro{padding:8px 2px}.flight-card{padding:17px}}
+@media(max-width:700px){.flight-home-cta{margin-top:20px}.flight-layout{gap:14px}.flight-intro h2{font-size:24px}.airport-chip{padding:9px 11px}}
+
+/* Main Home welcome video — preserves the existing purple, gold and white theme. */
+.home-video-feature{margin:0 0 24px;padding:0}
+.home-welcome-video{display:block;width:100%;max-height:68vh;aspect-ratio:16/9;object-fit:contain;background:#090510;border:1px solid rgba(255,215,90,.42);border-radius:18px;box-shadow:0 14px 38px rgba(20,0,35,.24)}
+.home-video-note{margin:8px 4px 0;color:var(--muted);font-size:11px;line-height:1.5}
+@media(max-width:700px){.home-video-feature{margin-bottom:18px}.home-welcome-video{max-height:52vh;border-radius:12px}}
