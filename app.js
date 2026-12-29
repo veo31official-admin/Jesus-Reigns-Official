@@ -173,3 +173,31 @@ loadStories();setConnection(false,'Connecting…');initBackend();
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(!paused){started=Date.now();raf=requestAnimationFrame(tick);}});
  render(0);if(!paused)play();else{pause.textContent='▶';pause.setAttribute('aria-label','Resume slideshow');}
 })();
+
+
+/* Branded launch intro: once per browser tab/session; never blocks app navigation. */
+(()=>{
+ const init=()=>{
+  const intro=document.getElementById('brandIntro');
+  if(!intro)return;
+  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let alreadySeen=false;
+  try{alreadySeen=sessionStorage.getItem('jr_brand_intro_seen')==='1';}catch(_){}
+  if(reduced||alreadySeen){intro.remove();return;}
+  intro.setAttribute('aria-hidden','false');
+  document.body.classList.add('intro-active');
+  let closed=false,timer;
+  const close=()=>{
+   if(closed)return;closed=true;
+   if(timer)clearTimeout(timer);
+   intro.classList.add('is-leaving');
+   intro.setAttribute('aria-hidden','true');
+   document.body.classList.remove('intro-active');
+   try{sessionStorage.setItem('jr_brand_intro_seen','1');}catch(_){}
+   setTimeout(()=>intro.remove(),700);
+  };
+  document.getElementById('brandIntroSkip')?.addEventListener('click',close,{once:true});
+  timer=setTimeout(close,4200);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
