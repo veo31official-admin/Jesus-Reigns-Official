@@ -240,3 +240,21 @@
 @media(prefers-reduced-motion:reduce){.bottomnav button{transition:none}}
 
 @media(max-width:700px){html,body{width:100%;max-width:100%;overflow-x:clip}body{overscroll-behavior-x:none}.topbar{position:relative;top:auto}.bottomnav{position:fixed!important;left:0!important;right:0!important;bottom:0!important;width:100%;max-width:100%;transform:none!important;-webkit-transform:translateZ(0);isolation:isolate;contain:layout paint;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;will-change:auto}.bottomnav button{transition:background-color .15s ease,color .15s ease!important}.bottomnav button:active{transform:none!important}main,.shell{min-width:0;max-width:100%;overflow-x:clip}}
+
+
+/* Lightweight branded launch intro (video can replace this later). */
+.brand-intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#563064 0%,#32163f 48%,#1b0b25 100%);color:#fff;opacity:1;visibility:visible;transition:opacity .65s ease,visibility .65s ease}
+.brand-intro::before,.brand-intro::after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(226,189,103,.13);border-radius:50%;width:min(82vw,560px);aspect-ratio:1;animation:intro-orbit 12s linear infinite}
+.brand-intro::after{width:min(66vw,440px);animation-direction:reverse;animation-duration:18s;border-color:rgba(255,255,255,.08)}
+.brand-intro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+.brand-intro-content{position:relative;z-index:1;display:flex;align-items:center;flex-direction:column;text-align:center;padding:30px 24px;animation:intro-rise 1s cubic-bezier(.2,.75,.25,1) both}
+.brand-intro-logo{width:clamp(112px,24vw,172px);height:clamp(112px,24vw,172px);object-fit:contain;filter:drop-shadow(0 8px 28px rgba(0,0,0,.3));animation:intro-glow 2.8s ease-in-out infinite}
+.brand-intro-rule{width:54px;height:2px;margin:27px 0 18px;background:linear-gradient(90deg,transparent,#e2bd67,transparent)}
+.brand-intro-name{margin:0;color:#f4d98f;font-size:clamp(14px,3vw,18px);font-weight:700;letter-spacing:.28em}
+.brand-intro-tagline{margin:10px 0 0;color:#e8dce9;font-size:11px;letter-spacing:.12em}
+.brand-intro-skip{margin-top:clamp(48px,12vh,88px);padding:10px 16px;border:1px solid rgba(255,255,255,.32);border-radius:999px;background:rgba(255,255,255,.06);color:#fff;font-size:12px;letter-spacing:.04em}
+.brand-intro-skip span{margin-left:8px;color:#f0d58c}
+@keyframes intro-rise{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes intro-glow{0%,100%{filter:drop-shadow(0 6px 18px rgba(226,189,103,.12))}50%{filter:drop-shadow(0 8px 30px rgba(226,189,103,.34))}}
+@keyframes intro-orbit{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.brand-intro,.brand-intro-content,.brand-intro-logo,.brand-intro::before,.brand-intro::after{animation:none!important;transition:none!important}.brand-intro{display:none!important}}
