@@ -2,11 +2,11 @@
 // Summit flight finder: sends the selected route and dates to Google Flights.
 const flightAirports = {MNL:'Manila',DVO:'Davao',CGY:'Cagayan de Oro',ILO:'Iloilo',CRK:'Clark',ZAM:'Zamboanga'};
 function updateFlightSearch(){
-  const from=$('flightFrom'), depart=$('flightDepart'), ret=$('flightReturn'), oneWay=$('flightOneWay');
+  const from=document.getElementById('flightFrom'), depart=document.getElementById('flightDepart'), ret=document.getElementById('flightReturn'), oneWay=document.getElementById('flightOneWay');
   const link=$('flightSearch'); if(!from||!depart||!ret||!oneWay||!link)return;
   const origin=from.value, outbound=depart.value, inbound=ret.value;
-  $('flightOriginLabel').textContent=flightAirports[origin]||origin;
-  $('flightReturnWrap').classList.toggle('hidden',oneWay.checked);
+  document.getElementById('flightOriginLabel').textContent=flightAirports[origin]||origin;
+  document.getElementById('flightReturnWrap').classList.toggle('hidden',oneWay.checked);
   ret.required=!oneWay.checked;
   ret.min=outbound;
   if(!oneWay.checked && inbound && inbound<outbound){ret.value=outbound;}
