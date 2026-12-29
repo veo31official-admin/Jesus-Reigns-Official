@@ -16,7 +16,7 @@ function updateFlightSearch(){
   link.setAttribute('aria-label',`Compare ${trip} flights from ${flightAirports[origin]||origin} to Cebu on Google Flights`);
 }
 document.addEventListener('DOMContentLoaded',()=>{
-  const from=$('flightFrom'), oneWay=$('flightOneWay'), depart=$('flightDepart'), ret=$('flightReturn');
+  const from=document.getElementById('flightFrom'), oneWay=document.getElementById('flightOneWay'), depart=document.getElementById('flightDepart'), ret=document.getElementById('flightReturn');
   if(!from)return;
   document.querySelectorAll('[data-airport]').forEach(button=>button.addEventListener('click',()=>{
     from.value=button.dataset.airport;
@@ -64,7 +64,10 @@ document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener
  }catch(err){toast('Copy unavailable. Please select and copy the text manually.');}
 }));
 
-$('year').textContent=new Date().getFullYear();\nstartLiveClock();\n$('announcementForm')?.addEventListener('submit',publishAnnouncement);\n$('notificationToggle')?.addEventListener('click',()=>{$('notificationPanel').classList.toggle('hidden');loadNotifications();});$('notificationClose')?.addEventListener('click',()=>$('notificationPanel').classList.add('hidden'));$('showBookmarks')?.addEventListener('click',showBookmarks);$('bibleVersion')?.addEventListener('change',searchBible);$('bibleResults')?.addEventListener('click',e=>{const b=e.target.closest('[data-bookmark-verse]');if(b){toggleBookmark(b.dataset.bookmarkVerse);return;}const j=e.target.closest('[data-journal-verse]');if(j)addVerseToJournal(j.dataset.reference,j.dataset.verseText);});
+$('year').textContent=new Date().getFullYear();
+startLiveClock();
+$('announcementForm')?.addEventListener('submit',publishAnnouncement);
+$('notificationToggle')?.addEventListener('click',()=>{$('notificationPanel').classList.toggle('hidden');loadNotifications();});$('notificationClose')?.addEventListener('click',()=>$('notificationPanel').classList.add('hidden'));$('showBookmarks')?.addEventListener('click',showBookmarks);$('bibleVersion')?.addEventListener('change',searchBible);$('bibleResults')?.addEventListener('click',e=>{const b=e.target.closest('[data-bookmark-verse]');if(b){toggleBookmark(b.dataset.bookmarkVerse);return;}const j=e.target.closest('[data-journal-verse]');if(j)addVerseToJournal(j.dataset.reference,j.dataset.verseText);});
 $('authOpen')?.addEventListener('click',()=>openAuth('login')); $('journalSignIn')?.addEventListener('click',()=>openAuth('login')); $('authClose')?.addEventListener('click',()=>$('authModal').classList.add('hidden'));
 $('authSwitch')?.addEventListener('click',()=>openAuth(authMode==='login'?'signup':'login'));
 $('logoutBtn')?.addEventListener('click',logout); $('searchBible')?.addEventListener('click',searchBible); $('bibleSearch')?.addEventListener('keydown',e=>{if(e.key==='Enter')searchBible()});
