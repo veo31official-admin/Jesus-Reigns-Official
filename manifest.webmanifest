@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Jesus Reigns",
+  "short_name": "Jesus Reigns",
+  "description": "Bible, daily devotion, prayer community and private faith journal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#24102f",
+  "theme_color": "#24102f",
+  "categories": [
+    "lifestyle",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
