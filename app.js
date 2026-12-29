@@ -65,9 +65,14 @@ document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener
 }));
 
 $('year').textContent=new Date().getFullYear();
+initNotificationSettings();
 startLiveClock();
 $('announcementForm')?.addEventListener('submit',publishAnnouncement);
-$('notificationToggle')?.addEventListener('click',()=>{$('notificationPanel').classList.toggle('hidden');loadNotifications();});$('notificationClose')?.addEventListener('click',()=>$('notificationPanel').classList.add('hidden'));$('showBookmarks')?.addEventListener('click',showBookmarks);$('bibleVersion')?.addEventListener('change',searchBible);$('bibleResults')?.addEventListener('click',e=>{const b=e.target.closest('[data-bookmark-verse]');if(b){toggleBookmark(b.dataset.bookmarkVerse);return;}const j=e.target.closest('[data-journal-verse]');if(j)addVerseToJournal(j.dataset.reference,j.dataset.verseText);});
+$('notificationToggle')?.addEventListener('click',()=>{if(!getNotificationsEnabled()){toast('In-app notifications are turned off. Open Settings to turn them on.');return;}$('notificationPanel').classList.toggle('hidden');loadNotifications();});
+$('notificationClose')?.addEventListener('click',()=>$('notificationPanel').classList.add('hidden'));
+$('settingsToggle')?.addEventListener('click',()=>{$('settingsPanel').classList.toggle('hidden');$('notificationPanel').classList.add('hidden');});
+$('settingsClose')?.addEventListener('click',()=>$('settingsPanel').classList.add('hidden'));
+$('notificationsEnabled')?.addEventListener('change',e=>setNotificationsEnabled(e.target.checked));$('showBookmarks')?.addEventListener('click',showBookmarks);$('bibleVersion')?.addEventListener('change',searchBible);$('bibleResults')?.addEventListener('click',e=>{const b=e.target.closest('[data-bookmark-verse]');if(b){toggleBookmark(b.dataset.bookmarkVerse);return;}const j=e.target.closest('[data-journal-verse]');if(j)addVerseToJournal(j.dataset.reference,j.dataset.verseText);});
 $('authOpen')?.addEventListener('click',()=>openAuth('login')); $('journalSignIn')?.addEventListener('click',()=>openAuth('login')); $('authClose')?.addEventListener('click',()=>$('authModal').classList.add('hidden'));
 $('authSwitch')?.addEventListener('click',()=>openAuth(authMode==='login'?'signup':'login'));
 $('logoutBtn')?.addEventListener('click',logout); $('searchBible')?.addEventListener('click',searchBible); $('bibleSearch')?.addEventListener('keydown',e=>{if(e.key==='Enter')searchBible()});
@@ -95,6 +100,21 @@ async function showBookmarks(){if(!session){openAuth();return;}const out=$('bibl
 function addVerseToJournal(reference,verse){if(!session){openAuth();return;}go('journal');$('entryTitle').value=`Reflection on ${reference}`;$('entryBody').value=`${reference}\n“${verse}”\n\nMy reflection:\n\nMy prayer:\n`;toast('Verse added to your journal draft. Save it when ready.');}
 async function publishAnnouncement(e){e.preventDefault();if(!session||!isAdmin){toast('Administrator access is required.');return;}const title=$('announcementTitle').value.trim(),message=$('announcementMessage').value.trim();if(!title||!message)return;const button=$('announcementForm').querySelector('button[type="submit"]');button.disabled=true;$('announcementStatus').textContent='Publishing…';try{const {error}=await db.from('announcements').insert({title,message,category:$('announcementCategory').value,published:true,published_at:new Date().toISOString()});if(error)throw error;$('announcementForm').reset();$('announcementStatus').textContent='Published successfully.';toast('App notification published.');loadNotifications();}catch(err){$('announcementStatus').textContent=err.message||'Could not publish.';}finally{button.disabled=false;}}
 async function loadNotifications(){const list=$('notificationList');if(!list||!db)return;try{const {data,error}=await db.from('announcements').select('id,title,message,category,published_at').eq('published',true).order('published_at',{ascending:false}).limit(15);if(error)throw error;list.innerHTML=(data||[]).map(n=>`<article class="notification-item"><h4>${esc(n.title)}</h4><p>${esc(n.message)}</p><small>${esc(n.category)} · ${n.published_at?new Date(n.published_at).toLocaleDateString():'Latest update'}</small></article>`).join('')||'<p class="smallmuted">No new announcements yet. Check back for church updates.</p>';}catch(e){list.innerHTML='<p class="smallmuted">Updates are temporarily unavailable.</p>';}}
+function getNotificationsEnabled(){try{return localStorage.getItem('jr_in_app_notifications')!=='off';}catch(_){return true;}}
+function setNotificationsEnabled(enabled){
+ try{localStorage.setItem('jr_in_app_notifications',enabled?'on':'off');}catch(_){}
+ const toggle=$('notificationsEnabled');if(toggle)toggle.checked=!!enabled;
+ $('notificationToggle')?.classList.toggle('notifications-muted',!enabled);
+ $('notificationDot')?.classList.toggle('hidden',!enabled);
+ if(!enabled){$('notificationPanel')?.classList.add('hidden');toast('In-app notifications turned off.');}
+ else{toast('In-app notifications turned on.');}
+}
+function initNotificationSettings(){
+ const enabled=getNotificationsEnabled();
+ const toggle=$('notificationsEnabled');if(toggle)toggle.checked=enabled;
+ $('notificationToggle')?.classList.toggle('notifications-muted',!enabled);
+ $('notificationDot')?.classList.toggle('hidden',!enabled);
+}
 function startLiveClock(){const render=()=>{const el=$('liveClock');if(el)el.textContent=new Intl.DateTimeFormat('en-PH',{timeZone:'Asia/Manila',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date());};render();setInterval(render,30000);}
 
 const fallbackStories=[['🌅','Creation','Genesis 1–2','God creates the heavens, the earth, and all living things.','God’s creation has purpose.'],['🌈','Noah and the Ark','Genesis 6–9','Noah trusts God’s instruction and builds an ark.','Trust and obedience matter.'],['⭐','Abraham’s Promise','Genesis 12, 15, 21','God calls Abraham and promises a great nation.','Faith trusts God’s promises.'],['🪨','David and Goliath','1 Samuel 17','David faces Goliath, relying on the Lord.','Courage grows when our confidence is in God.']];
