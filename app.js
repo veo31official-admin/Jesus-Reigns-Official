@@ -55,6 +55,15 @@ document.addEventListener('DOMContentLoaded',()=>syncHomeVideo('home'));
 // Always bind navigation before loading Supabase. A backend failure must never disable the UI.
 document.addEventListener('click',e=>{const nav=e.target.closest('[data-page]'); if(nav){e.preventDefault();go(nav.dataset.page);return;} const jump=e.target.closest('[data-go]'); if(jump){e.preventDefault();go(jump.dataset.go);}});
 $('menuToggle')?.addEventListener('click',()=>$('sidebar')?.classList.toggle('open'));
+document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
+ const value=button.dataset.copy;
+ try{
+  if(navigator.clipboard&&window.isSecureContext) await navigator.clipboard.writeText(value);
+  else {const field=document.createElement('textarea');field.value=value;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();document.execCommand('copy');field.remove();}
+  toast('Copied to clipboard.');
+ }catch(err){toast('Copy unavailable. Please select and copy the text manually.');}
+}));
+
 $('year').textContent=new Date().getFullYear();
 $('authOpen')?.addEventListener('click',()=>openAuth('login')); $('journalSignIn')?.addEventListener('click',()=>openAuth('login')); $('authClose')?.addEventListener('click',()=>$('authModal').classList.add('hidden'));
 $('authSwitch')?.addEventListener('click',()=>openAuth(authMode==='login'?'signup':'login'));

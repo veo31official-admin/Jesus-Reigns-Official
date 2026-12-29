@@ -47,3 +47,14 @@
 .home-welcome-video{display:block;width:100%;max-height:68vh;aspect-ratio:16/9;object-fit:contain;background:#090510;border:1px solid rgba(255,215,90,.42);border-radius:18px;box-shadow:0 14px 38px rgba(20,0,35,.24)}
 .home-video-note{margin:8px 4px 0;color:var(--muted);font-size:11px;line-height:1.5}
 @media(max-width:700px){.home-video-feature{margin-bottom:18px}.home-welcome-video{max-height:52vh;border-radius:12px}}
+
+/* Ministry information and giving pages — consistent with the existing theme. */
+.payment-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.9fr);gap:18px;align-items:start;margin-top:20px}
+.payment-qr-card,.payment-details{padding:22px}
+.payment-qr-card h2,.payment-details h2{font:700 21px 'Playfair Display',Georgia,serif;color:var(--purple);margin:2px 0 15px}
+.payment-qr{display:block;width:min(100%,390px);margin:8px auto 12px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.payment-detail{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.payment-detail span{grid-column:1/-1;color:var(--muted);font-size:11px}
+.payment-detail strong{overflow-wrap:anywhere;color:var(--ink)}
+.payment-warning{margin-top:18px;padding:14px;border-radius:10px;background:#fff8e9;color:#75551e;font-size:12px;line-height:1.6}
+@media(max-width:760px){.payment-layout{grid-template-columns:1fr}.payment-qr{width:min(100%,330px)}}
