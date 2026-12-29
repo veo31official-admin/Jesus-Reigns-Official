@@ -3,7 +3,7 @@
 const flightAirports = {MNL:'Manila',DVO:'Davao',CGY:'Cagayan de Oro',ILO:'Iloilo',CRK:'Clark',ZAM:'Zamboanga'};
 function updateFlightSearch(){
   const from=document.getElementById('flightFrom'), depart=document.getElementById('flightDepart'), ret=document.getElementById('flightReturn'), oneWay=document.getElementById('flightOneWay');
-  const link=$('flightSearch'); if(!from||!depart||!ret||!oneWay||!link)return;
+  const link=document.getElementById('flightSearch'); if(!from||!depart||!ret||!oneWay||!link)return;
   const origin=from.value, outbound=depart.value, inbound=ret.value;
   document.getElementById('flightOriginLabel').textContent=flightAirports[origin]||origin;
   document.getElementById('flightReturnWrap').classList.toggle('hidden',oneWay.checked);
