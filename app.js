@@ -110,3 +110,36 @@ $('recoveryForm').addEventListener('submit',saveNewPassword);
 // Local stories render even when the online service is offline.
 loadStories();setConnection(false,'Connecting…');initBackend();
 })();
+
+
+/* Home photo gallery: all curated images in assets/photos, autoplay with manual controls. */
+(()=>{
+ const root=document.getElementById('homePhotoGallery');
+ if(!root)return;
+ const slides=[...root.querySelectorAll('.home-gallery-slide')];
+ const count=root.querySelector('#homeGalleryCount');
+ const progress=root.querySelector('#homeGalleryProgress');
+ const pause=root.querySelector('#homeGalleryPause');
+ if(!slides.length)return;
+ let current=0,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,started=Date.now(),timer=null,raf=null;
+ const duration=6000;
+ const render=(next)=>{
+   current=(next+slides.length)%slides.length;
+   slides.forEach((slide,i)=>{const active=i===current;slide.classList.toggle('is-active',active);slide.setAttribute('aria-hidden',active?'false':'true');});
+   count.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+   started=Date.now();if(progress)progress.style.width='0%';
+ };
+ const stop=()=>{if(timer)clearInterval(timer);if(raf)cancelAnimationFrame(raf);timer=null;raf=null;};
+ const tick=()=>{if(paused||document.hidden){return;}const pct=Math.min(100,(Date.now()-started)/duration*100);if(progress)progress.style.width=pct+'%';if(pct>=100)render(current+1);raf=requestAnimationFrame(tick);};
+ const play=()=>{stop();paused=false;pause.textContent='Ⅱ';pause.setAttribute('aria-label','Pause slideshow');started=Date.now();raf=requestAnimationFrame(tick);};
+ const hold=()=>{paused=true;stop();pause.textContent='▶';pause.setAttribute('aria-label','Resume slideshow');};
+ root.querySelector('#homeGalleryPrev').addEventListener('click',()=>{render(current-1);if(!paused)play();});
+ root.querySelector('#homeGalleryNext').addEventListener('click',()=>{render(current+1);if(!paused)play();});
+ pause.addEventListener('click',()=>paused?play():hold());
+ root.addEventListener('mouseenter',()=>{if(!paused){stop();}});
+ root.addEventListener('mouseleave',()=>{if(!paused){started=Date.now();raf=requestAnimationFrame(tick);}});
+ root.addEventListener('focusin',()=>{if(!paused)stop();});
+ root.addEventListener('focusout',()=>{if(!paused){started=Date.now();raf=requestAnimationFrame(tick);}});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(!paused){started=Date.now();raf=requestAnimationFrame(tick);}});
+ render(0);if(!paused)play();else{pause.textContent='▶';pause.setAttribute('aria-label','Resume slideshow');}
+})();
