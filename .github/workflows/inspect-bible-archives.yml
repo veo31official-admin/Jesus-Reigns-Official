@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "Genesis_Bible_Part_*_of_16.zip"
+      - "Genesis_Additions_Part_*_of_4.zip"
       - ".github/workflows/inspect-bible-archives.yml"
   workflow_dispatch:
 
@@ -20,26 +21,31 @@ jobs:
           lfs: false
       - name: Install image optimizer
         run: python -m pip install --upgrade Pillow
-      - name: Extract organized images and build catalogue
+      - name: Extract, deduplicate, and catalogue all Genesis images
         run: |
           python - <<'PY'
-          import csv, io, json, pathlib, re, zipfile
+          import csv, hashlib, io, json, pathlib, re, shutil, zipfile
           from PIL import Image, ImageOps
           root = pathlib.Path(".")
           out = root / "assets" / "bible-stories" / "genesis"
+          archives = sorted(list(root.glob("Genesis_Bible_Part_*_of_16.zip")) + list(root.glob("Genesis_Additions_Part_*_of_4.zip")))
+          original = [p for p in archives if "Genesis_Bible_Part_" in p.name]
+          additions = [p for p in archives if "Genesis_Additions_Part_" in p.name]
+          if len(original) != 16 or len(additions) != 4:
+              raise SystemExit(f"Expected 16 original + 4 additions archives; found {len(original)} + {len(additions)}")
+          if out.exists():
+              shutil.rmtree(out)
           out.mkdir(parents=True, exist_ok=True)
-          archives = sorted(root.glob("Genesis_Bible_Part_*_of_16.zip"))
-          if len(archives) != 16:
-              raise SystemExit(f"Expected 16 archives, found {len(archives)}")
-          entries, index_rows, missing_rows = [], [], []
-          seen = set()
+          entries, index_rows, missing_rows, duplicates = [], [], [], []
+          seen_hashes, used_paths = {}, set()
           for archive in archives:
               with zipfile.ZipFile(archive) as z:
                   for info in z.infolist():
                       if info.is_dir():
                           continue
                       name = info.filename.replace("\\", "/")
-                      if name.startswith("/") or ".." in pathlib.PurePosixPath(name).parts:
+                      pure = pathlib.PurePosixPath(name)
+                      if name.startswith("/") or ".." in pure.parts:
                           raise SystemExit(f"Unsafe archive path: {name}")
                       if name.upper().endswith("INDEX.CSV"):
                           try:
@@ -58,20 +64,33 @@ jobs:
                           continue
                       if not re.search(r"\.(png|jpe?g|webp)$", name, re.I):
                           continue
-                      if name in seen:
-                          raise SystemExit(f"Duplicate archive path: {name}")
-                      seen.add(name)
-                      target_rel = pathlib.PurePosixPath(name).with_suffix(".webp")
+                      raw = z.read(info)
+                      digest = hashlib.sha256(raw).hexdigest()
+                      if digest in seen_hashes:
+                          duplicates.append({"archive": archive.name, "source_path": name, "duplicate_of": seen_hashes[digest], "sha256": digest})
+                          continue
+                      target_rel = pure.with_suffix(".webp")
+                      target_key = target_rel.as_posix()
+                      if target_key in used_paths:
+                          target_rel = target_rel.with_name(target_rel.stem + "__" + archive.stem.replace("Genesis_", "") + target_rel.suffix)
+                          target_key = target_rel.as_posix()
+                          serial = 2
+                          while target_key in used_paths:
+                              target_rel = target_rel.with_name(target_rel.stem + f"_{serial}" + target_rel.suffix)
+                              target_key = target_rel.as_posix()
+                              serial += 1
                       target = out.joinpath(*target_rel.parts)
                       target.parent.mkdir(parents=True, exist_ok=True)
-                      with Image.open(io.BytesIO(z.read(info))) as im:
+                      with Image.open(io.BytesIO(raw)) as im:
                           im = ImageOps.exif_transpose(im).convert("RGB")
                           im.thumbnail((1800, 1800), Image.Resampling.LANCZOS)
                           im.save(target, "WEBP", quality=83, method=6)
-                      chapter = re.search(r"Chapter_(\d+)", name)
-                      page = re.search(r"Page_(\d+)", name)
-                      stem = pathlib.PurePosixPath(name).stem
-                      title = re.sub(r"^Gen_\d+_Page_\d+_v[\d-]+_", "", stem)
+                      used_paths.add(target_key)
+                      seen_hashes[digest] = name
+                      chapter = re.search(r"Chapter[_ -]?(\d+)", name, re.I)
+                      page = re.search(r"Page[_ -]?(\d+)", name, re.I)
+                      stem = pure.stem
+                      title = re.sub(r"^Gen[_ -]?\d+[_ -]?Page[_ -]?\d+[_ -]?v[\d-]+_", "", stem, flags=re.I)
                       alt = re.search(r"_alt(\d*)$", title, re.I)
                       alt_number = int(alt.group(1) or "1") if alt else 0
                       if alt:
@@ -85,10 +104,11 @@ jobs:
                           parts = refs.group(1).split("-")
                           verses = "-".join(parts[1:]) if len(parts) > 1 else parts[0]
                           verse_ref = f"Genesis {int(chapter.group(1))}:{verses}"
+                      section = "alternate" if "02_Alternate_Versions" in name else "main"
                       entries.append({
                           "source_path": name,
                           "path": "assets/bible-stories/genesis/" + target_rel.as_posix(),
-                          "section": "alternate" if name.startswith("02_Alternate_Versions/") else "main",
+                          "section": section,
                           "chapter": int(chapter.group(1)) if chapter else None,
                           "page": int(page.group(1)) if page else None,
                           "reference": verse_ref,
@@ -97,21 +117,26 @@ jobs:
           entries.sort(key=lambda x: (x["section"], x["chapter"] or 0, x["page"] or 0, x["source_path"]))
           (out / "catalog.json").write_text(json.dumps({
               "book": "Genesis", "archive_count": len(archives),
-              "image_count": len(entries), "entries": entries,
+              "image_count": len(entries), "duplicate_count": len(duplicates),
+              "entries": entries, "duplicates": duplicates,
               "index": index_rows, "missing_pages": missing_rows
           }, ensure_ascii=False, indent=2), encoding="utf-8")
-          print(f"Extracted and optimized {len(entries)} images from {len(archives)} archives.")
+          (out / "duplicates-report.json").write_text(json.dumps(duplicates, ensure_ascii=False, indent=2), encoding="utf-8")
+          print(f"Extracted {len(entries)} unique images from {len(archives)} archives.")
+          print(f"Removed {len(duplicates)} exact-content duplicates.")
           print(f"INDEX rows: {len(index_rows)}; missing-page rows: {len(missing_rows)}")
+          print("Main pages:", sum(1 for x in entries if x["section"] == "main"))
+          print("Alternate versions:", sum(1 for x in entries if x["section"] == "alternate"))
           PY
       - name: Commit optimized Bible story assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/bible-stories/genesis
+          git add -A assets/bible-stories/genesis
           if git diff --cached --quiet; then
             echo "No generated asset changes."
           else
-            git commit -m "feat: add organized Genesis Bible story images"
+            git commit -m "feat: complete Genesis Bible story archive and remove duplicates"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
