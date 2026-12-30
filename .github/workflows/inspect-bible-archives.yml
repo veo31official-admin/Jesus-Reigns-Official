@@ -72,15 +72,26 @@ jobs:
                       page = re.search(r"Page_(\d+)", name)
                       stem = pathlib.PurePosixPath(name).stem
                       title = re.sub(r"^Gen_\d+_Page_\d+_v[\d-]+_", "", stem)
-                      title = title.replace("_alt", " (Alternate)").replace("_", " ")
+                      alt = re.search(r"_alt(\d*)$", title, re.I)
+                      alt_number = int(alt.group(1) or "1") if alt else 0
+                      if alt:
+                          title = title[:alt.start()]
+                      title = title.replace("_", " ").strip()
+                      if alt:
+                          title += " (Alternate)" if alt_number == 1 else f" (Alternate {alt_number})"
                       refs = re.search(r"_v([\d-]+)_", stem)
+                      verse_ref = "Genesis"
+                      if chapter and refs:
+                          parts = refs.group(1).split("-")
+                          verses = "-".join(parts[1:]) if len(parts) > 1 else parts[0]
+                          verse_ref = f"Genesis {int(chapter.group(1))}:{verses}"
                       entries.append({
                           "source_path": name,
                           "path": "assets/bible-stories/genesis/" + target_rel.as_posix(),
                           "section": "alternate" if name.startswith("02_Alternate_Versions/") else "main",
                           "chapter": int(chapter.group(1)) if chapter else None,
                           "page": int(page.group(1)) if page else None,
-                          "reference": ("Genesis " + str(int(chapter.group(1))) + ":" + refs.group(1).replace("-", "-")) if chapter and refs else "Genesis",
+                          "reference": verse_ref,
                           "title": title
                       })
           entries.sort(key=lambda x: (x["section"], x["chapter"] or 0, x["page"] or 0, x["source_path"]))
