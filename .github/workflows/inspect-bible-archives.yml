@@ -1,9 +1,10 @@
-name: Inspect Bible story archives
+name: Build Genesis Bible Stories assets
 
 on:
   push:
     branches: [main]
     paths:
+      - "Genesis_Bible_Part_*_of_16.zip"
       - ".github/workflows/inspect-bible-archives.yml"
   workflow_dispatch:
 
@@ -11,42 +12,89 @@ permissions:
   contents: write
 
 jobs:
-  inspect:
+  extract:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           lfs: false
-      - name: Inventory the 16 Genesis archives
+      - name: Install image optimizer
+        run: python -m pip install --upgrade Pillow
+      - name: Extract organized images and build catalogue
         run: |
           python - <<'PY'
-          import json, zipfile, pathlib, re
+          import csv, io, json, pathlib, re, zipfile
+          from PIL import Image, ImageOps
           root = pathlib.Path(".")
+          out = root / "assets" / "bible-stories" / "genesis"
+          out.mkdir(parents=True, exist_ok=True)
           archives = sorted(root.glob("Genesis_Bible_Part_*_of_16.zip"))
-          report = {"archives_found": len(archives), "archives": [], "entries": []}
+          if len(archives) != 16:
+              raise SystemExit(f"Expected 16 archives, found {len(archives)}")
+          entries, index_rows, missing_rows = [], [], []
+          seen = set()
           for archive in archives:
-              try:
-                  with zipfile.ZipFile(archive) as z:
-                      names = [i for i in z.infolist() if not i.is_dir()]
-                      row = {
-                          "archive": archive.name,
-                          "archive_bytes": archive.stat().st_size,
-                          "files": len(names),
-                          "images": sum(bool(re.search(r"\.(jpe?g|png|webp|gif|avif)$", i.filename, re.I)) for i in names),
-                          "videos": sum(bool(re.search(r"\.(mp4|mov|webm)$", i.filename, re.I)) for i in names),
-                          "members": [{"name": i.filename, "bytes": i.file_size} for i in names]
-                      }
-                      report["archives"].append(row)
-              except Exception as e:
-                  report["archives"].append({"archive": archive.name, "error": str(e)})
-          pathlib.Path("bible-archive-inventory.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-          print(f"Found {len(archives)} archives.")
-          print(f"Total files: {sum(x.get('files', 0) for x in report['archives'])}")
-          print(f"Total images: {sum(x.get('images', 0) for x in report['archives'])}")
+              with zipfile.ZipFile(archive) as z:
+                  for info in z.infolist():
+                      if info.is_dir():
+                          continue
+                      name = info.filename.replace("\\", "/")
+                      if name.startswith("/") or ".." in pathlib.PurePosixPath(name).parts:
+                          raise SystemExit(f"Unsafe archive path: {name}")
+                      if name.upper().endswith("INDEX.CSV"):
+                          try:
+                              index_rows.extend(list(csv.DictReader(io.StringIO(z.read(info).decode("utf-8-sig")))))
+                          except Exception as e:
+                              print(f"Could not parse {name}: {e}")
+                          continue
+                      if name.upper().endswith("MISSING_PAGES.CSV"):
+                          try:
+                              missing_rows.extend(list(csv.DictReader(io.StringIO(z.read(info).decode("utf-8-sig")))))
+                          except Exception as e:
+                              print(f"Could not parse {name}: {e}")
+                          continue
+                      if name.upper().endswith("README.TXT"):
+                          (out / "README.txt").write_bytes(z.read(info))
+                          continue
+                      if not re.search(r"\.(png|jpe?g|webp)$", name, re.I):
+                          continue
+                      if name in seen:
+                          raise SystemExit(f"Duplicate archive path: {name}")
+                      seen.add(name)
+                      target_rel = pathlib.PurePosixPath(name).with_suffix(".webp")
+                      target = out.joinpath(*target_rel.parts)
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      with Image.open(io.BytesIO(z.read(info))) as im:
+                          im = ImageOps.exif_transpose(im).convert("RGB")
+                          im.thumbnail((1800, 1800), Image.Resampling.LANCZOS)
+                          im.save(target, "WEBP", quality=83, method=6)
+                      chapter = re.search(r"Chapter_(\d+)", name)
+                      page = re.search(r"Page_(\d+)", name)
+                      stem = pathlib.PurePosixPath(name).stem
+                      title = re.sub(r"^Gen_\d+_Page_\d+_v[\d-]+_", "", stem)
+                      title = title.replace("_alt", " (Alternate)").replace("_", " ")
+                      refs = re.search(r"_v([\d-]+)_", stem)
+                      entries.append({
+                          "source_path": name,
+                          "path": "assets/bible-stories/genesis/" + target_rel.as_posix(),
+                          "section": "alternate" if name.startswith("02_Alternate_Versions/") else "main",
+                          "chapter": int(chapter.group(1)) if chapter else None,
+                          "page": int(page.group(1)) if page else None,
+                          "reference": ("Genesis " + str(int(chapter.group(1))) + ":" + refs.group(1).replace("-", "-")) if chapter and refs else "Genesis",
+                          "title": title
+                      })
+          entries.sort(key=lambda x: (x["section"], x["chapter"] or 0, x["page"] or 0, x["source_path"]))
+          (out / "catalog.json").write_text(json.dumps({
+              "book": "Genesis", "archive_count": len(archives),
+              "image_count": len(entries), "entries": entries,
+              "index": index_rows, "missing_pages": missing_rows
+          }, ensure_ascii=False, indent=2), encoding="utf-8")
+          print(f"Extracted and optimized {len(entries)} images from {len(archives)} archives.")
+          print(f"INDEX rows: {len(index_rows)}; missing-page rows: {len(missing_rows)}")
           PY
-      - name: Commit inventory
+      - name: Commit optimized Bible story assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bible-archive-inventory.json
-          git diff --cached --quiet || (git commit -m "chore: inventory Bible story image archives" && git push)
+          git add assets/bible-stories/genesis
+          git diff --cached --quiet || (git commit -m "feat: add organized Genesis Bible story images" && git push)
