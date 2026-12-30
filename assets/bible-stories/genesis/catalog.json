@@ -1,8 +1,90 @@
 {
   "book": "Genesis",
-  "archive_count": 16,
-  "image_count": 116,
+  "archive_count": 20,
+  "image_count": 148,
+  "duplicate_count": 0,
   "entries": [
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1-6_The_Serpent_Questions_Eve_alt.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1-6_The_Serpent_Questions_Eve_alt.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 1,
+      "reference": "Genesis 3:1-6",
+      "title": "The Serpent Questions Eve (Alternate)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1-6_The_Serpent_Questions_Eve_alt2.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1-6_The_Serpent_Questions_Eve_alt2.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 1,
+      "reference": "Genesis 3:1-6",
+      "title": "The Serpent Questions Eve (Alternate 2)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 1,
+      "reference": "Genesis 3:1",
+      "title": "The Serpent Questions Eve (Alternate)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt2.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt2.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 1,
+      "reference": "Genesis 3:1",
+      "title": "The Serpent Questions Eve (Alternate 2)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt3.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt3.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 1,
+      "reference": "Genesis 3:1",
+      "title": "The Serpent Questions Eve (Alternate 3)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 2,
+      "reference": "Genesis 3:2-3",
+      "title": "Eve Answers the Serpent (Alternate)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt2.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt2.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 2,
+      "reference": "Genesis 3:2-3",
+      "title": "Eve Answers the Serpent (Alternate 2)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt3.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt3.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 2,
+      "reference": "Genesis 3:2-3",
+      "title": "Eve Answers the Serpent (Alternate 3)"
+    },
+    {
+      "source_path": "02_Alternate_Versions/Chapter_03/Gen_03_Page_10_v3-11_Who_Told_Thee_alt.png",
+      "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_03/Gen_03_Page_10_v3-11_Who_Told_Thee_alt.webp",
+      "section": "alternate",
+      "chapter": 3,
+      "page": 10,
+      "reference": "Genesis 3:11",
+      "title": "Who Told Thee (Alternate)"
+    },
     {
       "source_path": "02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt.png",
       "path": "assets/bible-stories/genesis/02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt.webp",
@@ -164,6 +246,213 @@
       "page": 31,
       "reference": "Genesis 23:10-20",
       "title": "Cave of Machpelah (Alternate 2)"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_01/Gen_01_Page_04_v1-9-10_Dry_Land_Appears.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_01/Gen_01_Page_04_v1-9-10_Dry_Land_Appears.webp",
+      "section": "main",
+      "chapter": 1,
+      "page": 4,
+      "reference": "Genesis 1:9-10",
+      "title": "Dry Land Appears"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_01/Gen_01_Page_05_v1-11-12_Vegetation_Appears.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_01/Gen_01_Page_05_v1-11-12_Vegetation_Appears.webp",
+      "section": "main",
+      "chapter": 1,
+      "page": 5,
+      "reference": "Genesis 1:11-12",
+      "title": "Vegetation Appears"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_01/Gen_01_Page_09_v1-26-27_Creation_of_Humanity.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_01/Gen_01_Page_09_v1-26-27_Creation_of_Humanity.webp",
+      "section": "main",
+      "chapter": 1,
+      "page": 9,
+      "reference": "Genesis 1:26-27",
+      "title": "Creation of Humanity"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_01/Gen_01_Page_10_v1-28-31_God_Blesses_Humanity.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_01/Gen_01_Page_10_v1-28-31_God_Blesses_Humanity.webp",
+      "section": "main",
+      "chapter": 1,
+      "page": 10,
+      "reference": "Genesis 1:28-31",
+      "title": "God Blesses Humanity"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_01/Gen_01_Page_12_v2-1-3_God_Rests_on_the_Seventh_Day.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_01/Gen_01_Page_12_v2-1-3_God_Rests_on_the_Seventh_Day.webp",
+      "section": "main",
+      "chapter": 1,
+      "page": 12,
+      "reference": "Genesis 1:1-3",
+      "title": "God Rests on the Seventh Day"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_02/Gen_02_Page_13_v2-4-8_The_Garden_of_Eden.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_02/Gen_02_Page_13_v2-4-8_The_Garden_of_Eden.webp",
+      "section": "main",
+      "chapter": 2,
+      "page": 13,
+      "reference": "Genesis 2:4-8",
+      "title": "The Garden of Eden"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_02/Gen_02_Page_15_v2-8-15_Adam_in_the_Garden.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_02/Gen_02_Page_15_v2-8-15_Adam_in_the_Garden.webp",
+      "section": "main",
+      "chapter": 2,
+      "page": 15,
+      "reference": "Genesis 2:8-15",
+      "title": "Adam in the Garden"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_02/Gen_02_Page_17_v2-18-20_Adam_Names_the_Animals.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_02/Gen_02_Page_17_v2-18-20_Adam_Names_the_Animals.webp",
+      "section": "main",
+      "chapter": 2,
+      "page": 17,
+      "reference": "Genesis 2:18-20",
+      "title": "Adam Names the Animals"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_02/Gen_02_Page_20_v2-24-25_The_First_Marriage.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_02/Gen_02_Page_20_v2-24-25_The_First_Marriage.webp",
+      "section": "main",
+      "chapter": 2,
+      "page": 20,
+      "reference": "Genesis 2:24-25",
+      "title": "The First Marriage"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 1,
+      "reference": "Genesis 3:1",
+      "title": "The Serpent Questions Eve"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 2,
+      "reference": "Genesis 3:2-3",
+      "title": "Eve Answers the Serpent"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_03_v3-4_The_Serpent_Challenges_Eve.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_03_v3-4_The_Serpent_Challenges_Eve.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 3,
+      "reference": "Genesis 3:4",
+      "title": "The Serpent Challenges Eve"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_04_v3-6_Eve_Takes_the_Fruit.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_04_v3-6_Eve_Takes_the_Fruit.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 4,
+      "reference": "Genesis 3:6",
+      "title": "Eve Takes the Fruit"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_05_v3-6_Adam_Eats_the_Fruit.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_05_v3-6_Adam_Eats_the_Fruit.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 5,
+      "reference": "Genesis 3:6",
+      "title": "Adam Eats the Fruit"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_06_v3-7_Coverings_of_Fig_Leaves.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_06_v3-7_Coverings_of_Fig_Leaves.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 6,
+      "reference": "Genesis 3:7",
+      "title": "Coverings of Fig Leaves"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_07_v3-8_Hiding_Among_the_Trees.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_07_v3-8_Hiding_Among_the_Trees.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 7,
+      "reference": "Genesis 3:8",
+      "title": "Hiding Among the Trees"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_08_v3-9_Where_Art_Thou.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_08_v3-9_Where_Art_Thou.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 8,
+      "reference": "Genesis 3:9",
+      "title": "Where Art Thou"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_10_v3-11_Who_Told_Thee.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_10_v3-11_Who_Told_Thee.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 10,
+      "reference": "Genesis 3:11",
+      "title": "Who Told Thee"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_11_v3-12_Adam_Answers.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_11_v3-12_Adam_Answers.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 11,
+      "reference": "Genesis 3:12",
+      "title": "Adam Answers"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_12_v3-13_Eve_Answers.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_12_v3-13_Eve_Answers.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 12,
+      "reference": "Genesis 3:13",
+      "title": "Eve Answers"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_13_v3-14_Judgment_on_the_Serpent.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_13_v3-14_Judgment_on_the_Serpent.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 13,
+      "reference": "Genesis 3:14",
+      "title": "Judgment on the Serpent"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_14_v3-15_The_Promise_of_the_Seed.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_14_v3-15_The_Promise_of_the_Seed.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 14,
+      "reference": "Genesis 3:15",
+      "title": "The Promise of the Seed"
+    },
+    {
+      "source_path": "01_Main_Pages/Chapter_03/Gen_03_Page_15_v3-16_Judgment_on_the_Woman.png",
+      "path": "assets/bible-stories/genesis/01_Main_Pages/Chapter_03/Gen_03_Page_15_v3-16_Judgment_on_the_Woman.webp",
+      "section": "main",
+      "chapter": 3,
+      "page": 15,
+      "reference": "Genesis 3:16",
+      "title": "Judgment on the Woman"
     },
     {
       "source_path": "01_Main_Pages/Chapter_06/Gen_06_Page_04_v6-6_Corruption_of_the_Earth.png",
@@ -1048,7 +1337,1488 @@
       "title": "Jacob Meets Rachel"
     }
   ],
+  "duplicates": [],
   "index": [
+    {
+      "Chapter": "6",
+      "Page": "4",
+      "Verses printed": "6:6",
+      "Title": "Corruption of the Earth",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_06/Gen_06_Page_04_v6-6_Corruption_of_the_Earth.png",
+      "Check before publishing": "Small/low-res (1536x864). Main quote is 6:6 but footer cites 6:11-12",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "6",
+      "Page": "6",
+      "Verses printed": "6:18",
+      "Title": "God Establishes His Covenant with Noah",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_06/Gen_06_Page_06_v6-18_God_Establishes_His_Covenant_with_Noah.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "7",
+      "Verses printed": "6:14",
+      "Title": "Command to Build the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "7",
+      "Verses printed": "6:14",
+      "Title": "Command to Build the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt.png",
+      "Check before publishing": "Quote is 7:1 wording labelled 6:14",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "7",
+      "Verses printed": "6:14",
+      "Title": "Command to Build the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt2.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "7",
+      "Verses printed": "6:14",
+      "Title": "Command to Build the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt3.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "7",
+      "Verses printed": "6:14",
+      "Title": "Command to Build the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt4.png",
+      "Check before publishing": "Quote is 7:1 wording labelled 6:14",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "7",
+      "Verses printed": "6:14",
+      "Title": "Command to Build the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_06/Gen_06_Page_07_v6-14_Command_to_Build_the_Ark_alt5.png",
+      "Check before publishing": "Quote repeats words (shialt in the ark)",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "8",
+      "Verses printed": "6:15-16",
+      "Title": "Dimensions of the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_06/Gen_06_Page_08_v6-15-16_Dimensions_of_the_Ark.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "9",
+      "Verses printed": "6:19-21",
+      "Title": "Animals and Food for the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_06/Gen_06_Page_09_v6-19-21_Animals_and_Food_for_the_Ark.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "6",
+      "Page": "9",
+      "Verses printed": "6:19-21",
+      "Title": "Animals and Food for the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_06/Gen_06_Page_09_v6-19-21_Animals_and_Food_for_the_Ark_alt.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "1",
+      "Verses printed": "7:2",
+      "Title": "Clean and Unclean Animals",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_01_v7-2_Clean_and_Unclean_Animals.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "2",
+      "Verses printed": "7:4",
+      "Title": "Seven Days Before the Flood",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_02_v7-4_Seven_Days_Before_the_Flood.png",
+      "Check before publishing": "Picture says Page 4 of 9 (filed as 2). Quote shown as 7:4 is really 7:10",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "3",
+      "Verses printed": "7:5",
+      "Title": "Noah and the Animals Enter the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_03_v7-5_Noah_and_the_Animals_Enter_the_Ark.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "3",
+      "Verses printed": "7:7",
+      "Title": "Noah and the Animals Enter the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_07/Gen_07_Page_03_v7-7_Noah_and_the_Animals_Enter_the_Ark_alt.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "4",
+      "Verses printed": "7:16",
+      "Title": "The Lord Shuts Noah In",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_04_v7-16_The_Lord_Shuts_Noah_In.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "5",
+      "Verses printed": "7:17",
+      "Title": "The Flood Begins",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_05_v7-17_The_Flood_Begins.png",
+      "Check before publishing": "Quote is a mix of verses (7:17); please proofread",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "6",
+      "Verses printed": "7:18",
+      "Title": "The Ark Rises",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_06_v7-18_The_Ark_Rises.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "7",
+      "Verses printed": "7:19-20",
+      "Title": "The Waters Prevail",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_07_v7-19-20_The_Waters_Prevail.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "8",
+      "Verses printed": "7:21-23",
+      "Title": "All Flesh Perishes",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_08_v7-21-23_All_Flesh_Perishes.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "9",
+      "Verses printed": "7:23-24",
+      "Title": "Noah Preserved in the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_07/Gen_07_Page_09_v7-23-24_Noah_Preserved_in_the_Ark.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "7",
+      "Page": "10",
+      "Verses printed": "7:1",
+      "Title": "Noah and His Family Enter the Ark",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_07/Gen_07_Page_10_v7-1_Noah_and_His_Family_Enter_the_Ark_alt.png",
+      "Check before publishing": "Header says Chapter 7 Page 10 of 10, but chapter 7 has 9 pages",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "8",
+      "Page": "1",
+      "Verses printed": "8:1",
+      "Title": "Waters Begin to Recede",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_01_v8-1_Waters_Begin_to_Recede.png",
+      "Check before publishing": "",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "8",
+      "Page": "2",
+      "Verses printed": "8:7",
+      "Title": "Noah Sends Out the Raven",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_02_v8-7_Noah_Sends_Out_the_Raven.png",
+      "Check before publishing": "",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "8",
+      "Page": "3",
+      "Verses printed": "8:8",
+      "Title": "Noah Sends Out the Dove",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_03_v8-8_Noah_Sends_Out_the_Dove.png",
+      "Check before publishing": "",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "8",
+      "Page": "4",
+      "Verses printed": "8:10-11",
+      "Title": "Dove Returns with Olive Leaf",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_04_v8-10-11_Dove_Returns_with_Olive_Leaf.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "8",
+      "Page": "4",
+      "Verses printed": "8:10-11",
+      "Title": "Dove Returns with Olive Leaf",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_08/Gen_08_Page_04_v8-10-11_Dove_Returns_with_Olive_Leaf_alt.png",
+      "Check before publishing": "WRONG quote (raven verse on olive leaf page)",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "8",
+      "Page": "4",
+      "Verses printed": "8:10-11",
+      "Title": "Dove Returns with Olive Leaf",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_08/Gen_08_Page_04_v8-10-11_Dove_Returns_with_Olive_Leaf_alt2.png",
+      "Check before publishing": "",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "8",
+      "Page": "5",
+      "Verses printed": "8:12",
+      "Title": "Dove Does Not Return",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_05_v8-12_Dove_Does_Not_Return.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "8",
+      "Page": "6",
+      "Verses printed": "8:13",
+      "Title": "The Earth Is Drying",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_06_v8-13_The_Earth_Is_Drying.png",
+      "Check before publishing": "Quote is 8:5 but labelled 8:13",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "8",
+      "Page": "7",
+      "Verses printed": "8:14",
+      "Title": "Noah Opens the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_07_v8-14_Noah_Opens_the_Ark.png",
+      "Check before publishing": "Quote is 8:6-7 but labelled 8:14",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "8",
+      "Page": "8",
+      "Verses printed": "8:18",
+      "Title": "Noah and Family Leave the Ark",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_08_v8-18_Noah_and_Family_Leave_the_Ark.png",
+      "Check before publishing": "Quote covers 8:18-19",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "8",
+      "Page": "9",
+      "Verses printed": "8:20-22",
+      "Title": "Noah Builds an Altar",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_08/Gen_08_Page_09_v8-20-22_Noah_Builds_an_Altar.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "9",
+      "Page": "2",
+      "Verses printed": "9:8-11",
+      "Title": "Covenant of God with Noah",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_09/Gen_09_Page_02_v9-8-11_Covenant_of_God_with_Noah.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "9",
+      "Page": "3",
+      "Verses printed": "9:12-17",
+      "Title": "Rainbow Sign of the Covenant",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_09/Gen_09_Page_03_v9-12-17_Rainbow_Sign_of_the_Covenant.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "9",
+      "Page": "5",
+      "Verses printed": "9:22-23",
+      "Title": "Ham Shem and Japheth",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_09/Gen_09_Page_05_v9-22-23_Ham_Shem_and_Japheth.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "9",
+      "Page": "6",
+      "Verses printed": "9:24-25",
+      "Title": "Noah Awakens",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_09/Gen_09_Page_06_v9-24-25_Noah_Awakens.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "9",
+      "Page": "7",
+      "Verses printed": "9:26-27",
+      "Title": "Noahs Prophecy",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_09/Gen_09_Page_07_v9-26-27_Noahs_Prophecy.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "10",
+      "Page": "2",
+      "Verses printed": "10:2-5",
+      "Title": "Descendants of Japheth",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_10/Gen_10_Page_02_v10-2-5_Descendants_of_Japheth.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "10",
+      "Page": "3",
+      "Verses printed": "10:6-14",
+      "Title": "Descendants of Ham",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_10/Gen_10_Page_03_v10-6-14_Descendants_of_Ham.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "10",
+      "Page": "4",
+      "Verses printed": "10:21-31",
+      "Title": "Descendants of Shem",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_10/Gen_10_Page_04_v10-21-31_Descendants_of_Shem.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "10",
+      "Page": "5",
+      "Verses printed": "10:32",
+      "Title": "Families and Nations",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_10/Gen_10_Page_05_v10-32_Families_and_Nations.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "1",
+      "Verses printed": "11:1-2",
+      "Title": "Tower of Babel",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_01_v11-1-2_Tower_of_Babel.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "2",
+      "Verses printed": "11:3-4",
+      "Title": "People Build a Great Tower",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_02_v11-3-4_People_Build_a_Great_Tower.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "4",
+      "Verses printed": "11:7-8",
+      "Title": "Lord Confounds Their Language",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_04_v11-7-8_Lord_Confounds_Their_Language.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "5",
+      "Verses printed": "11:8-9",
+      "Title": "People Scattered",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_05_v11-8-9_People_Scattered.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "6",
+      "Verses printed": "11:10-17",
+      "Title": "Generations of Shem",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_06_v11-10-17_Generations_of_Shem.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "7",
+      "Verses printed": "11:24-26",
+      "Title": "Generations of Terah",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_07_v11-24-26_Generations_of_Terah.png",
+      "Check before publishing": "Quote is 11:31, labelled 11:24-26",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "8",
+      "Verses printed": "11:27-31",
+      "Title": "Terahs Journey to Haran",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_08_v11-27-31_Terahs_Journey_to_Haran.png",
+      "Check before publishing": "Typo in Key Lesson (rigilt)",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "11",
+      "Page": "9",
+      "Verses printed": "11:32",
+      "Title": "Death of Terah",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_11/Gen_11_Page_09_v11-32_Death_of_Terah.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "12",
+      "Page": "4",
+      "Verses printed": "12:4-5",
+      "Title": "Abram Departs from Haran",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_12/Gen_12_Page_04_v12-4-5_Abram_Departs_from_Haran.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "12",
+      "Page": "5",
+      "Verses printed": "12:5-6",
+      "Title": "Abram Enters Canaan",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_12/Gen_12_Page_05_v12-5-6_Abram_Enters_Canaan.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "12",
+      "Page": "8",
+      "Verses printed": "12:8",
+      "Title": "Abram Journeys Toward Bethel",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_12/Gen_12_Page_08_v12-8_Abram_Journeys_Toward_Bethel.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "1",
+      "Verses printed": "13:1-2",
+      "Title": "Abram and Lot Return from Egypt",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_01_v13-1-2_Abram_and_Lot_Return_from_Egypt.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "1",
+      "Verses printed": "13:1-2",
+      "Title": "Abram and Lot Return from Egypt",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_13/Gen_13_Page_01_v13-1-2_Abram_and_Lot_Return_from_Egypt_alt.png",
+      "Check before publishing": "WRONG quote (not Genesis 13:1-2)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "2",
+      "Verses printed": "13:2-4",
+      "Title": "Abrams Great Wealth",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_02_v13-2-4_Abrams_Great_Wealth.png",
+      "Check before publishing": "Typo (journeyes)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "3",
+      "Verses printed": "13:3-4",
+      "Title": "Return to the Altar at Bethel",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_03_v13-3-4_Return_to_the_Altar_at_Bethel.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "4",
+      "Verses printed": "13:5-6",
+      "Title": "Abram and Lots Possessions",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_04_v13-5-6_Abram_and_Lots_Possessions.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "5",
+      "Verses printed": "13:7",
+      "Title": "Strife Between the Herdsmen",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_05_v13-7_Strife_Between_the_Herdsmen.png",
+      "Check before publishing": "Title typo (Herdsmen)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "6",
+      "Verses printed": "13:8-9",
+      "Title": "Abram Seeks Peace with Lot",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_06_v13-8-9_Abram_Seeks_Peace_with_Lot.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "8",
+      "Verses printed": "13:11-13",
+      "Title": "Lot Journeys Eastward",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_08_v13-11-13_Lot_Journeys_Eastward.png",
+      "Check before publishing": "Quote does not match KJV 13:11-13",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "13",
+      "Page": "9",
+      "Verses printed": "13:14-18",
+      "Title": "Abram Dwells in Hebron",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_13/Gen_13_Page_09_v13-14-18_Abram_Dwells_in_Hebron.png",
+      "Check before publishing": "Label 13:14-18 but quote is mostly 13:18",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "1",
+      "Verses printed": "14:1-4",
+      "Title": "The Kings Make War",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_01_v14-1-4_The_Kings_Make_War.png",
+      "Check before publishing": "WRONG quote (not KJV Genesis 14)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "2",
+      "Verses printed": "14:4-7",
+      "Title": "Five Kings Rebel",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_02_v14-4-7_Five_Kings_Rebel.png",
+      "Check before publishing": "Label 14:4-7 but quote is not KJV wording; reference shows as (IKJV)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "3",
+      "Verses printed": "14:5-9",
+      "Title": "Kings Gather in the Vale of Siddim",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_03_v14-5-9_Kings_Gather_in_the_Vale_of_Siddim.png",
+      "Check before publishing": "WRONG quote (not KJV)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "4",
+      "Verses printed": "14:10-12",
+      "Title": "Battle in the Vale of Siddim",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_04_v14-10-12_Battle_in_the_Vale_of_Siddim.png",
+      "Check before publishing": "WRONG quote (not KJV)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "4",
+      "Verses printed": "14:10-12",
+      "Title": "Battle and Capture of Lot",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_14/Gen_14_Page_04_v14-10-12_Battle_and_Capture_of_Lot_alt.png",
+      "Check before publishing": "WRONG quote (not KJV)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "4",
+      "Verses printed": "14:10-12",
+      "Title": "Battle and Capture of Lot",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_14/Gen_14_Page_04_v14-10-12_Battle_and_Capture_of_Lot_alt2.png",
+      "Check before publishing": "WRONG quote (not KJV)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "5",
+      "Verses printed": "14:13",
+      "Title": "Abram Hears Lot Was Taken",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_05_v14-13_Abram_Hears_Lot_Was_Taken.png",
+      "Check before publishing": "Quote does not match KJV 14:13",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "6",
+      "Verses printed": "14:14",
+      "Title": "Abram Arms 318 Servants",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_06_v14-14_Abram_Arms_318_Servants.png",
+      "Check before publishing": "Quote does not match KJV 14:14 wording",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "7",
+      "Verses printed": "14:15",
+      "Title": "Night Attack",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_07_v14-15_Night_Attack.png",
+      "Check before publishing": "WRONG quote (mentions Chaldeans)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "8",
+      "Verses printed": "14:16",
+      "Title": "Abram Recovers Lot",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_08_v14-16_Abram_Recovers_Lot.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "8",
+      "Verses printed": "14:16",
+      "Title": "Abram Recovers Lot",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_14/Gen_14_Page_08_v14-16_Abram_Recovers_Lot_alt.png",
+      "Check before publishing": "WRONG quote (this is 13:8)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "14",
+      "Page": "9",
+      "Verses printed": "14:17-20",
+      "Title": "Abram Meets Melchizedek",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_14/Gen_14_Page_09_v14-17-20_Abram_Meets_Melchizedek.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "15",
+      "Page": "1",
+      "Verses printed": "15:1-6",
+      "Title": "Gods Covenant with Abram",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_15/Gen_15_Page_01_v15-1-6_Gods_Covenant_with_Abram.png",
+      "Check before publishing": "Quote is 15:13, footer says 15:1-6",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "15",
+      "Page": "2",
+      "Verses printed": "15:6",
+      "Title": "Abram Believes Gods Promise",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_15/Gen_15_Page_02_v15-6_Abram_Believes_Gods_Promise.png",
+      "Check before publishing": "Quote 15:6, footer says 15:7-9",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "15",
+      "Page": "3",
+      "Verses printed": "15:7-9",
+      "Title": "Promise of the Land",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_15/Gen_15_Page_03_v15-7-9_Promise_of_the_Land.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "15",
+      "Page": "6",
+      "Verses printed": "15:17-21",
+      "Title": "God Confirms His Covenant",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_15/Gen_15_Page_06_v15-17-21_God_Confirms_His_Covenant.png",
+      "Check before publishing": "Label 15:17-21 but quote is about 15:7-12",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "16",
+      "Page": "7",
+      "Verses printed": "16:1-6",
+      "Title": "Hagar and Sarai",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_16/Gen_16_Page_07_v16-1-6_Hagar_and_Sarai.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "16",
+      "Page": "8",
+      "Verses printed": "16:7-16",
+      "Title": "Hagar Flees from Sarai",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_16/Gen_16_Page_08_v16-7-16_Hagar_Flees_from_Sarai.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "16",
+      "Page": "9",
+      "Verses printed": "16:7-14",
+      "Title": "Angel Finds Hagar",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_16/Gen_16_Page_09_v16-7-14_Angel_Finds_Hagar.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "16",
+      "Page": "10",
+      "Verses printed": "16:15-16",
+      "Title": "Promise to Hagar and Birth of Ishmael",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_16/Gen_16_Page_10_v16-15-16_Promise_to_Hagar_and_Birth_of_Ishmael.png",
+      "Check before publishing": "Quote is 16:10-11, labelled 16:15-16",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "17",
+      "Page": "11",
+      "Verses printed": "17:1-8",
+      "Title": "Everlasting Covenant",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_17/Gen_17_Page_11_v17-1-8_Everlasting_Covenant.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "17",
+      "Page": "12",
+      "Verses printed": "17:9-16",
+      "Title": "Abrams Name Changed",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_17/Gen_17_Page_12_v17-9-16_Abrams_Name_Changed.png",
+      "Check before publishing": "Quote is 17:1-2, labelled 17:9-16",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "17",
+      "Page": "13",
+      "Verses printed": "17:15-22",
+      "Title": "Isaac Promised to Sarah",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_17/Gen_17_Page_13_v17-15-22_Isaac_Promised_to_Sarah.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "17",
+      "Page": "14",
+      "Verses printed": "17:23-27",
+      "Title": "Abraham Obeys the Covenant",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_17/Gen_17_Page_14_v17-23-27_Abraham_Obeys_the_Covenant.png",
+      "Check before publishing": "WRONG quote (this is Genesis 21:14)",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "18",
+      "Page": "15",
+      "Verses printed": "18:1-8",
+      "Title": "Three Visitors",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_18/Gen_18_Page_15_v18-1-8_Three_Visitors.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "18",
+      "Page": "17",
+      "Verses printed": "18:16-33",
+      "Title": "Abraham Pleads for Sodom",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_18/Gen_18_Page_17_v18-16-33_Abraham_Pleads_for_Sodom.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "18",
+      "Page": "17",
+      "Verses printed": "18:16-33",
+      "Title": "Abraham Pleads for Sodom",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_18/Gen_18_Page_17_v18-16-33_Abraham_Pleads_for_Sodom_alt.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "19",
+      "Page": "19",
+      "Verses printed": "19:12-22",
+      "Title": "Angels Warn Lot",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_19/Gen_19_Page_19_v19-12-22_Angels_Warn_Lot.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "19",
+      "Page": "20",
+      "Verses printed": "19:23-29",
+      "Title": "Lot Escapes Sodom",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_19/Gen_19_Page_20_v19-23-29_Lot_Escapes_Sodom.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "19",
+      "Page": "21",
+      "Verses printed": "19:30-38",
+      "Title": "Lot in the Mountain Cave",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_19/Gen_19_Page_21_v19-30-38_Lot_in_the_Mountain_Cave.png",
+      "Check before publishing": "Quote is about 19:14 and 19:30, not the whole range",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "20",
+      "Page": "22",
+      "Verses printed": "20:1-7",
+      "Title": "Abraham and Abimelech",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_20/Gen_20_Page_22_v20-1-7_Abraham_and_Abimelech.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "20",
+      "Page": "23",
+      "Verses printed": "20:8-18",
+      "Title": "Abimelech Confronts Abraham",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_20/Gen_20_Page_23_v20-8-18_Abimelech_Confronts_Abraham.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "21",
+      "Page": "24",
+      "Verses printed": "21:1-7",
+      "Title": "Birth of Isaac",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_21/Gen_21_Page_24_v21-1-7_Birth_of_Isaac.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "21",
+      "Page": "25",
+      "Verses printed": "21:8-21",
+      "Title": "Hagar and Ishmael Sent Away",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_21/Gen_21_Page_25_v21-8-21_Hagar_and_Ishmael_Sent_Away.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "21",
+      "Page": "26",
+      "Verses printed": "21:22-34",
+      "Title": "Covenant with Abimelech",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_21/Gen_21_Page_26_v21-22-34_Covenant_with_Abimelech.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "22",
+      "Page": "27",
+      "Verses printed": "22:1-8",
+      "Title": "God Tests Abrahams Faith",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_22/Gen_22_Page_27_v22-1-8_God_Tests_Abrahams_Faith.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "22",
+      "Page": "28",
+      "Verses printed": "22:9-14",
+      "Title": "God Provides a Ram",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_22/Gen_22_Page_28_v22-9-14_God_Provides_a_Ram.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "22",
+      "Page": "28",
+      "Verses printed": "22:9-14",
+      "Title": "God Provides a Ram",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_22/Gen_22_Page_28_v22-9-14_God_Provides_a_Ram_alt.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "22",
+      "Page": "29",
+      "Verses printed": "22:15-24",
+      "Title": "God Renews His Promise",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_22/Gen_22_Page_29_v22-15-24_God_Renews_His_Promise.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "23",
+      "Page": "31",
+      "Verses printed": "23:10-20",
+      "Title": "Cave of Machpelah",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_23/Gen_23_Page_31_v23-10-20_Cave_of_Machpelah.png",
+      "Check before publishing": "Quote is from earlier in chapter 23",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "23",
+      "Page": "31",
+      "Verses printed": "23:10-20",
+      "Title": "Cave of Machpelah",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_23/Gen_23_Page_31_v23-10-20_Cave_of_Machpelah_alt.png",
+      "Check before publishing": "Quote does not match label 23:10-20",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "23",
+      "Page": "31",
+      "Verses printed": "23:10-20",
+      "Title": "Cave of Machpelah",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_23/Gen_23_Page_31_v23-10-20_Cave_of_Machpelah_alt2.png",
+      "Check before publishing": "Quote is from earlier in chapter 23",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "24",
+      "Page": "33",
+      "Verses printed": "24:15-27",
+      "Title": "Servant Prays at the Well",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_24/Gen_24_Page_33_v24-15-27_Servant_Prays_at_the_Well.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "24",
+      "Page": "36",
+      "Verses printed": "24:62-67",
+      "Title": "Rebekah Journeys to Isaac",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_24/Gen_24_Page_36_v24-62-67_Rebekah_Journeys_to_Isaac.png",
+      "Check before publishing": "Quote starts before 24:62",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "25",
+      "Page": "39",
+      "Verses printed": "25:19-26",
+      "Title": "Birth of Esau and Jacob",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_25/Gen_25_Page_39_v25-19-26_Birth_of_Esau_and_Jacob.png",
+      "Check before publishing": "Quote is mostly 25:20-23",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "26",
+      "Page": "41",
+      "Verses printed": "26:1-11",
+      "Title": "Isaac and the Promise",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_26/Gen_26_Page_41_v26-1-11_Isaac_and_the_Promise.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "26",
+      "Page": "42",
+      "Verses printed": "26:12-22",
+      "Title": "Isaac Reopens the Wells",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_26/Gen_26_Page_42_v26-12-22_Isaac_Reopens_the_Wells.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "26",
+      "Page": "43",
+      "Verses printed": "26:23-33",
+      "Title": "God Appears at Beersheba",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_26/Gen_26_Page_43_v26-23-33_God_Appears_at_Beersheba.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "27",
+      "Page": "45",
+      "Verses printed": "27:11-20",
+      "Title": "Rebekahs Plan",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_27/Gen_27_Page_45_v27-11-20_Rebekahs_Plan.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "27",
+      "Page": "46",
+      "Verses printed": "27:21-29",
+      "Title": "Jacob Receives the Blessing",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_27/Gen_27_Page_46_v27-21-29_Jacob_Receives_the_Blessing.png",
+      "Check before publishing": "Garbled words in quote",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "27",
+      "Page": "47",
+      "Verses printed": "27:30-40",
+      "Title": "Esau Discovers the Deception",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_27/Gen_27_Page_47_v27-30-40_Esau_Discovers_the_Deception.png",
+      "Check before publishing": "Quote is from 27:36-38",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "27",
+      "Page": "48",
+      "Verses printed": "27:41-46",
+      "Title": "Esau Plots Revenge",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_27/Gen_27_Page_48_v27-41-46_Esau_Plots_Revenge.png",
+      "Check before publishing": "Quote is from 27:36-39, not 27:41-46; broken letter",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "28",
+      "Page": "49",
+      "Verses printed": "28:1-9",
+      "Title": "Jacob Sent Away",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_28/Gen_28_Page_49_v28-1-9_Jacob_Sent_Away.png",
+      "Check before publishing": "",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "29",
+      "Page": "52",
+      "Verses printed": "29:1-14",
+      "Title": "Jacob Meets Rachel",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_29/Gen_29_Page_52_v29-1-14_Jacob_Meets_Rachel.png",
+      "Check before publishing": "Typo (aat)",
+      "Identical copies found": "4"
+    },
+    {
+      "Chapter": "1",
+      "Page": "4",
+      "Verses printed": "1:9-10",
+      "Title": "Dry Land Appears",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_01/Gen_01_Page_04_v1-9-10_Dry_Land_Appears.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "1",
+      "Page": "5",
+      "Verses printed": "1:11-12",
+      "Title": "Vegetation Appears",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_01/Gen_01_Page_05_v1-11-12_Vegetation_Appears.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "1",
+      "Page": "9",
+      "Verses printed": "1:26-27",
+      "Title": "Creation of Humanity",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_01/Gen_01_Page_09_v1-26-27_Creation_of_Humanity.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "1",
+      "Page": "10",
+      "Verses printed": "1:28-31",
+      "Title": "God Blesses Humanity",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_01/Gen_01_Page_10_v1-28-31_God_Blesses_Humanity.png",
+      "Check before publishing": "Quote is not KJV wording",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "1",
+      "Page": "12",
+      "Verses printed": "2:1-3",
+      "Title": "God Rests on the Seventh Day",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_01/Gen_01_Page_12_v2-1-3_God_Rests_on_the_Seventh_Day.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "2",
+      "Page": "13",
+      "Verses printed": "2:4-8",
+      "Title": "The Garden of Eden",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_02/Gen_02_Page_13_v2-4-8_The_Garden_of_Eden.png",
+      "Check before publishing": "Quote is 2:8 only. Picture shows Eve, the fruit and serpent before Eve is created",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "2",
+      "Page": "15",
+      "Verses printed": "2:8-15",
+      "Title": "Adam in the Garden",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_02/Gen_02_Page_15_v2-8-15_Adam_in_the_Garden.png",
+      "Check before publishing": "WRONG quote (this is 2:21-22)",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "2",
+      "Page": "17",
+      "Verses printed": "2:18-20",
+      "Title": "Adam Names the Animals",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_02/Gen_02_Page_17_v2-18-20_Adam_Names_the_Animals.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "2",
+      "Page": "20",
+      "Verses printed": "2:24-25",
+      "Title": "The First Marriage",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_02/Gen_02_Page_20_v2-24-25_The_First_Marriage.png",
+      "Check before publishing": "",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "3",
+      "Page": "1",
+      "Verses printed": "3:1",
+      "Title": "The Serpent Questions Eve",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve.png",
+      "Check before publishing": "",
+      "Identical copies found": "2"
+    },
+    {
+      "Chapter": "3",
+      "Page": "1",
+      "Verses printed": "3:1",
+      "Title": "The Serpent Questions Eve",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt.png",
+      "Check before publishing": "Quote is not KJV wording",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "1",
+      "Verses printed": "3:1-6",
+      "Title": "The Serpent Questions Eve",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1-6_The_Serpent_Questions_Eve_alt.png",
+      "Check before publishing": "Spelled subtle; KJV has subtil",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "1",
+      "Verses printed": "3:1",
+      "Title": "The Serpent Questions Eve",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt2.png",
+      "Check before publishing": "Spelled subtle; KJV has subtil",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "1",
+      "Verses printed": "3:1",
+      "Title": "The Serpent Questions Eve",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1_The_Serpent_Questions_Eve_alt3.png",
+      "Check before publishing": "Lower caption is not KJV wording",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "1",
+      "Verses printed": "3:1-6",
+      "Title": "The Serpent Questions Eve",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_01_v3-1-6_The_Serpent_Questions_Eve_alt2.png",
+      "Check before publishing": "Spelled subtle; KJV has subtil",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "2",
+      "Verses printed": "3:2-3",
+      "Title": "Eve Answers the Serpent",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "2",
+      "Verses printed": "3:2-3",
+      "Title": "Eve Answers the Serpent",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "2",
+      "Verses printed": "3:2-3",
+      "Title": "Eve Answers the Serpent",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt2.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "2",
+      "Verses printed": "3:2-3",
+      "Title": "Eve Answers the Serpent",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_02_v3-2-3_Eve_Answers_the_Serpent_alt3.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "3",
+      "Verses printed": "3:4",
+      "Title": "The Serpent Challenges Eve",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_03_v3-4_The_Serpent_Challenges_Eve.png",
+      "Check before publishing": "WRONG quote (this is 3:1, labelled 3:4)",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "4",
+      "Verses printed": "3:6",
+      "Title": "Eve Takes the Fruit",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_04_v3-6_Eve_Takes_the_Fruit.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "5",
+      "Verses printed": "3:6",
+      "Title": "Adam Eats the Fruit",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_05_v3-6_Adam_Eats_the_Fruit.png",
+      "Check before publishing": "Quote is not KJV wording",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "6",
+      "Verses printed": "3:7",
+      "Title": "Coverings of Fig Leaves",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_06_v3-7_Coverings_of_Fig_Leaves.png",
+      "Check before publishing": "Quote is not KJV wording (KJV says aprons)",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "7",
+      "Verses printed": "3:8",
+      "Title": "Hiding Among the Trees",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_07_v3-8_Hiding_Among_the_Trees.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "8",
+      "Verses printed": "3:9",
+      "Title": "Where Art Thou",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_08_v3-9_Where_Art_Thou.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "10",
+      "Verses printed": "3:11",
+      "Title": "Who Told Thee",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_10_v3-11_Who_Told_Thee.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "10",
+      "Verses printed": "3:11",
+      "Title": "Who Told Thee",
+      "Type": "alternate",
+      "File": "02_Alternate_Versions/Chapter_03/Gen_03_Page_10_v3-11_Who_Told_Thee_alt.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "11",
+      "Verses printed": "3:12",
+      "Title": "Adam Answers",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_11_v3-12_Adam_Answers.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "12",
+      "Verses printed": "3:13",
+      "Title": "Eve Answers",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_12_v3-13_Eve_Answers.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "13",
+      "Verses printed": "3:14",
+      "Title": "Judgment on the Serpent",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_13_v3-14_Judgment_on_the_Serpent.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "14",
+      "Verses printed": "3:15",
+      "Title": "The Promise of the Seed",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_14_v3-15_The_Promise_of_the_Seed.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
+    {
+      "Chapter": "3",
+      "Page": "15",
+      "Verses printed": "3:16",
+      "Title": "Judgment on the Woman",
+      "Type": "main",
+      "File": "01_Main_Pages/Chapter_03/Gen_03_Page_15_v3-16_Judgment_on_the_Woman.png",
+      "Check before publishing": "",
+      "Identical copies found": "1"
+    },
     {
       "Chapter": "6",
       "Page": "4",
@@ -2211,6 +3981,86 @@
     }
   ],
   "missing_pages": [
+    {
+      "Chapter": "1",
+      "Missing": "Pages 1, 2, 3, 6, 7, 8, 11"
+    },
+    {
+      "Chapter": "2",
+      "Missing": "Pages 14, 16, 18, 19"
+    },
+    {
+      "Chapter": "3",
+      "Missing": "Page 9, pages 16 to 20"
+    },
+    {
+      "Chapter": "4-5",
+      "Missing": "Entire chapters"
+    },
+    {
+      "Chapter": "6",
+      "Missing": "Pages 1, 2, 3, 5, 10"
+    },
+    {
+      "Chapter": "9",
+      "Missing": "Pages 1, 4, 8, 9"
+    },
+    {
+      "Chapter": "10",
+      "Missing": "Page 1"
+    },
+    {
+      "Chapter": "11",
+      "Missing": "Page 3"
+    },
+    {
+      "Chapter": "12",
+      "Missing": "Pages 1, 2, 3, 6, 7, 9"
+    },
+    {
+      "Chapter": "13",
+      "Missing": "Page 7"
+    },
+    {
+      "Chapter": "15",
+      "Missing": "Pages 4, 5, 7, 8, 9"
+    },
+    {
+      "Chapter": "18",
+      "Missing": "Page 16"
+    },
+    {
+      "Chapter": "19",
+      "Missing": "Page 18"
+    },
+    {
+      "Chapter": "23",
+      "Missing": "Page 30"
+    },
+    {
+      "Chapter": "24",
+      "Missing": "Pages 32, 34, 35"
+    },
+    {
+      "Chapter": "25",
+      "Missing": "Pages 37, 38, 40"
+    },
+    {
+      "Chapter": "26",
+      "Missing": "Page 44"
+    },
+    {
+      "Chapter": "28",
+      "Missing": "Pages 50, 51"
+    },
+    {
+      "Chapter": "29",
+      "Missing": "29:15 onward"
+    },
+    {
+      "Chapter": "30-50",
+      "Missing": "Entire chapters"
+    },
     {
       "Chapter": "1-5",
       "Missing": "Entire chapters (nothing from Genesis 1:1 to 5:32)"
