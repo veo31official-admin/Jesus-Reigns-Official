@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "Genesis_Bible_Part_*_of_16.zip"
-      - "Genesis_Additions_Part_*_of_4.zip"
+      - "archives/bible/genesis-source/Genesis_Bible_Part_*_of_16.zip"
+      - "archives/bible/genesis-source/Genesis_Additions_Part_*_of_4.zip"
       - ".github/workflows/inspect-bible-archives.yml"
   workflow_dispatch:
 
@@ -28,7 +28,8 @@ jobs:
           from PIL import Image, ImageOps
           root = pathlib.Path(".")
           out = root / "assets" / "bible-stories" / "genesis"
-          archives = sorted(list(root.glob("Genesis_Bible_Part_*_of_16.zip")) + list(root.glob("Genesis_Additions_Part_*_of_4.zip")))
+          archive_root = root / "archives" / "bible" / "genesis-source"
+          archives = sorted(list(archive_root.glob("Genesis_Bible_Part_*_of_16.zip")) + list(archive_root.glob("Genesis_Additions_Part_*_of_4.zip")))
           original = [p for p in archives if "Genesis_Bible_Part_" in p.name]
           additions = [p for p in archives if "Genesis_Additions_Part_" in p.name]
           if len(original) != 16 or len(additions) != 4:
