@@ -303,3 +303,7 @@
  .genesis-reader-btn{min-height:44px;padding:9px 8px;font-size:11px}
  .genesis-reader-controls span{font-size:10px}
 }
+
+/* Multilingual Bible catalogue and passage reader */
+.bible-language-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 10px}.bible-language-toolbar select{min-width:0;width:100%}.bible-keyword-search{margin:12px 0 16px;padding:12px 14px;border:1px solid #d8c9a955;border-radius:12px;background:#ffffff08}.bible-keyword-search summary{cursor:pointer;color:var(--gold,#d7b46a);font-weight:700;font-size:13px}.bible-keyword-search .toolbar{margin-top:12px}.bible-provider-note,.bible-copyright{font-size:11px;line-height:1.6;color:var(--muted,#bdb3c4)}.bible-passage{display:grid;gap:10px}.bible-passage-heading{padding:15px 16px;border-radius:12px;background:linear-gradient(135deg,#4c2b5b22,#d7b46a14)}.bible-passage-heading h2{margin:4px 0 0;font-family:'Playfair Display',serif}.bible-external-verse{margin:0}.bible-copyright{margin:12px 0 0}.bible-passage>a{font-size:11px;color:var(--gold,#d7b46a)}
+@media(max-width:600px){.bible-language-toolbar{grid-template-columns:1fr}.bible-toolbar #bibleReference{flex:1 1 100%;min-width:0}.bible-toolbar #readBiblePassage{flex:1}.bible-keyword-search .toolbar{display:grid;grid-template-columns:1fr}.bible-keyword-search .toolbar>*{width:100%;max-width:none}}
