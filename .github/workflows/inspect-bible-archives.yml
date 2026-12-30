@@ -1,0 +1,52 @@
+name: Inspect Bible story archives
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/inspect-bible-archives.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Inventory the 16 Genesis archives
+        run: |
+          python - <<'PY'
+          import json, zipfile, pathlib, re
+          root = pathlib.Path(".")
+          archives = sorted(root.glob("Genesis_Bible_Part_*_of_16.zip"))
+          report = {"archives_found": len(archives), "archives": [], "entries": []}
+          for archive in archives:
+              try:
+                  with zipfile.ZipFile(archive) as z:
+                      names = [i for i in z.infolist() if not i.is_dir()]
+                      row = {
+                          "archive": archive.name,
+                          "archive_bytes": archive.stat().st_size,
+                          "files": len(names),
+                          "images": sum(bool(re.search(r"\.(jpe?g|png|webp|gif|avif)$", i.filename, re.I)) for i in names),
+                          "videos": sum(bool(re.search(r"\.(mp4|mov|webm)$", i.filename, re.I)) for i in names),
+                          "members": [{"name": i.filename, "bytes": i.file_size} for i in names]
+                      }
+                      report["archives"].append(row)
+              except Exception as e:
+                  report["archives"].append({"archive": archive.name, "error": str(e)})
+          pathlib.Path("bible-archive-inventory.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+          print(f"Found {len(archives)} archives.")
+          print(f"Total files: {sum(x.get('files', 0) for x in report['archives'])}")
+          print(f"Total images: {sum(x.get('images', 0) for x in report['archives'])}")
+          PY
+      - name: Commit inventory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bible-archive-inventory.json
+          git diff --cached --quiet || (git commit -m "chore: inventory Bible story image archives" && git push)
