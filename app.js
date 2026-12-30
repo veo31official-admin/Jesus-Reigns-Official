@@ -147,14 +147,36 @@ const genesisMessages={
 function storyMarkup(s){return `<article class="card story-card"><div class="storyicon">${esc(s.icon||'✧')}</div><small class="eyebrow">${esc(s.scripture_reference||s.ref||'')}</small><h3>${esc(s.title)}</h3><p>${esc(s.summary||'')}</p><p><b>Lesson:</b> ${esc(s.lesson||'')}</p></article>`;}
 function renderGenesisCatalog(catalog){
  const grid=$('storyGrid'), entries=Array.isArray(catalog.entries)?catalog.entries:[];
- const main=entries.filter(x=>x.section==='main'), alternate=entries.filter(x=>x.section==='alternate');
+ const main=entries.filter(x=>x.section==='main').sort((a,b)=>(a.chapter||0)-(b.chapter||0)||(a.page||0)-(b.page||0)||a.source_path.localeCompare(b.source_path));
+ const alternate=entries.filter(x=>x.section==='alternate');
  const chapters=[...new Set(main.map(x=>x.chapter).filter(Number.isFinite))].sort((a,b)=>a-b);
- const groups=chapters.map(ch=>{
-  const pages=main.filter(x=>x.chapter===ch).sort((a,b)=>(a.page||0)-(b.page||0));
-  return `<section class="genesis-chapter"><div class="genesis-chapter-head"><div><span class="eyebrow">GENESIS CHAPTER ${ch}</span><h2>${ch===6?'Noah and the Ark':ch===7?'The Flood':ch===8?'A New Beginning':ch===9?'God’s Covenant':ch===10?'Families and Nations':ch===11?'The Tower of Babel':ch<=17?'The Journey of Abraham':ch<=21?'Abraham and His Family':ch<=24?'God’s Promise Continues':ch<=26?'Isaac and the Next Generation':ch===27?'Jacob and Esau':ch===28?'Jacob’s Journey':'Jacob’s New Life'}</h2></div><span class="genesis-page-count">${pages.length} illustrated page${pages.length===1?'':'s'}</span></div><p class="genesis-commentary">${esc(genesisMessages[ch]||'Read the passage carefully and reflect on what it reveals about God, people, faith, and daily life.')}</p><div class="genesis-page-grid">${pages.map(p=>`<figure class="genesis-page"><img src="${esc(p.path)}" alt="${esc(p.title)}" loading="lazy" decoding="async"><figcaption><b>${esc(p.title)}</b><span>${esc(p.reference)}</span></figcaption></figure>`).join('')}</div></section>`;
- }).join('');
- const altHtml=alternate.length?`<details class="genesis-alternates"><summary>View ${alternate.length} alternate illustration${alternate.length===1?'':'s'}</summary><p class="muted">These are preserved separately from the main reading sequence, exactly as organized in your archives.</p><div class="genesis-page-grid">${alternate.map(p=>`<figure class="genesis-page"><img src="${esc(p.path)}" alt="${esc(p.title)}" loading="lazy" decoding="async"><figcaption><b>${esc(p.title)}</b><span>${esc(p.reference)}</span></figcaption></figure>`).join('')}</div></details>`:'';
- grid.innerHTML=`<div class="genesis-intro card"><span class="eyebrow">ILLUSTRATED SCRIPTURE JOURNEY</span><h2>Genesis: Beginnings, Faith, and God’s Promises</h2><p>Follow the illustrated pages in the same chapter and page order preserved in the 16 original ZIP archives. Each chapter includes a short reflection to help connect the account with everyday faith.</p><div class="genesis-stats"><span><b>${main.length}</b> main illustrations</span><span><b>${alternate.length}</b> alternate versions</span><span><b>${chapters.length}</b> chapters represented</span></div></div>${groups}${altHtml}<p class="smallmuted">The archive index and missing-page notes are retained in the generated catalogue. This collection shows the pages supplied; it does not imply that every page of Genesis is included.</p>`;
+ const chapterNames={6:'Noah and the Ark',7:'The Flood',8:'A New Beginning',9:'God’s Covenant',10:'Families and Nations',11:'The Tower of Babel',27:'Jacob and Esau',28:'Jacob’s Journey',29:'Jacob’s New Life'};
+ const chapterLabel=ch=>chapterNames[ch]||(ch<=17?'The Journey of Abraham':ch<=21?'Abraham and His Family':ch<=24?'God’s Promise Continues':'Isaac and the Next Generation');
+ const messages=chapters.map(ch=>`<section class="genesis-chapter-note"><span class="eyebrow">GENESIS ${ch}</span><h3>${chapterLabel(ch)}</h3><p>${esc(genesisMessages[ch]||'Read the passage carefully and reflect on what it reveals about God, people, faith, and daily life.')}</p></section>`).join('');
+ grid.innerHTML=`<div class="genesis-intro card"><span class="eyebrow">ILLUSTRATED SCRIPTURE JOURNEY</span><h2>Genesis: Beginnings, Faith, and God’s Promises</h2><p>Read one illustrated page at a time. Use the Previous and Next buttons to move through the supplied pages in chapter and page order.</p><div class="genesis-stats"><span><b>${main.length}</b> main pages</span><span><b>${alternate.length}</b> alternate versions</span><span><b>${chapters.length}</b> chapters represented</span></div></div>
+ <section class="genesis-reader" aria-label="Genesis illustrated page reader">
+  <div class="genesis-reader-heading"><div><span class="eyebrow" id="genesisChapterLabel">GENESIS</span><h2 id="genesisPageTitle">Loading illustrated page…</h2><p id="genesisPageReference"></p></div><span id="genesisPageCounter" class="genesis-page-count"></span></div>
+  <div class="genesis-image-stage"><img id="genesisReaderImage" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="genesis-reader-controls"><button type="button" id="genesisPrev" class="genesis-reader-btn">← Previous</button><span id="genesisProgress" aria-live="polite"></span><button type="button" id="genesisNext" class="genesis-reader-btn primary">Next page →</button></div>
+ </section>
+ <div class="genesis-chapter-notes"><h2>Chapter reflections</h2>${messages}</div>
+ ${alternate.length?`<details class="genesis-alternates"><summary>View ${alternate.length} alternate illustrations</summary><p>Alternate versions remain separate from the main page-by-page reading sequence.</p><div class="genesis-alternate-grid">${alternate.map(p=>`<figure><img src="${esc(p.path)}" alt="${esc(p.title)}" loading="lazy" decoding="async"><figcaption>${esc(p.title)} · ${esc(p.reference)}</figcaption></figure>`).join('')}</div></details>`:''}
+ <p class="smallmuted">The archive index and missing-page notes are retained. Only supplied pages are shown; missing pages are not represented as completed.</p>`;
+ let index=0;
+ const image=$('genesisReaderImage'), prev=$('genesisPrev'), next=$('genesisNext');
+ function showPage(n){
+  index=Math.max(0,Math.min(main.length-1,n));const p=main[index];
+  $('genesisChapterLabel').textContent='GENESIS CHAPTER '+(p.chapter??'');
+  $('genesisPageTitle').textContent=p.title||'Illustrated Bible page';
+  $('genesisPageReference').textContent=p.reference||'Genesis';
+  $('genesisPageCounter').textContent='Page '+(index+1)+' of '+main.length;
+  $('genesisProgress').textContent=(index+1)+' / '+main.length;
+  image.src=p.path;image.alt=(p.title||'Genesis illustrated page')+' — '+(p.reference||'Genesis');
+  prev.disabled=index===0;next.disabled=index===main.length-1;
+ }
+ prev.addEventListener('click',()=>{showPage(index-1);$('genesisReader').scrollIntoView({behavior:'smooth',block:'start'});});
+ next.addEventListener('click',()=>{showPage(index+1);$('genesisReader').scrollIntoView({behavior:'smooth',block:'start'});});
+ showPage(0);
 }
 async function loadStories(){
  const grid=$('storyGrid');
